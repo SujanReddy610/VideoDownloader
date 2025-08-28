@@ -1,0 +1,58 @@
+.video-downloader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 3rem;
+  font-family: Arial, sans-serif;
+}
+
+.video-downloader h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #1e40af; /* blue-800 */
+}
+
+.video-downloader input {
+  border: 2px solid #ccc;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  width: 24rem;
+  transition: border 0.2s ease;
+}
+
+.video-downloader input:focus {
+  border-color: #2563eb; /* blue-600 */
+  outline: none;
+}
+
+.video-downloader button {
+  background-color: #2563eb;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.video-downloader button:hover {
+  background-color: #1e3a8a; /* blue-900 */
+}
+
+.video-downloader button:disabled {
+  background-color: #9ca3af; /* gray-400 */
+  cursor: not-allowed;
+}
+
+.video-downloader .download-section {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.video-downloader .download-section a {
+  color: #2563eb;
+  text-decoration: underline;
+  font-weight: 500;
+}

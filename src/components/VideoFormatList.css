@@ -1,0 +1,13 @@
+.format-list {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.format-list ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.format-list li {
+    margin: 5px 0;
+}
